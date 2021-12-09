@@ -1,3 +1,1 @@
-![](https://grafana.com/static/img/heros/home-typing_background.png)
-    
-https://grafana.com/static/img/heros/home-typing_background.png
+<iframe src="https://player.vimeo.com/video/561723556?badge=0&autopause=0&player_id=0&app_id=58479&loop=true" frameborder=0 allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style=position:absolute;top:0;left:0;width:100%;height:100% title=quick_demo.mp4></iframe>
