@@ -36,3 +36,13 @@ echo "deb https://repos.influxdata.com/debian buster stable" | sudo tee /etc/apt
 $ sudo apt-get update
 $ sudo apt-get install influxdb
 ```
+
+###### 5.influxdb にて　databaseを作成する
+
+```bash
+$ influx  
+$ create database uecs  
+$ show databases  
+uecs が作成されていることを確認してください。  
+
+```
